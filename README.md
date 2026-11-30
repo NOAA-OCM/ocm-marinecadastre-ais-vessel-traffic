@@ -17,7 +17,7 @@ Access the [bulk order](https://hub.marinecadastre.gov/pages/vesseltraffic) site
 **GeoParquet 2.0 option** 
 - 2024, 2025, and 2026 monthly vessel track file [URLs](https://ocmgeodatastor1.blob.core.windows.net/marinecadastre/aistrack/index-aistrack.html)
 - Base directory: `https://ocmgeodatastor1.blob.core.windows.net/marinecadastre/aistrack/`
-- Monthly vessel track [readme](https://github.com/NOAA-OCM/ocm-marinecadastre-ais-vessel-trafficdata/data/ais-tracks-readme.md)
+- Monthly vessel track [readme](https://github.com/NOAA-OCM/ocm-marinecadastre-ais-vessel-trafficdata/docs/ais-tracks-readme.md)
 - Tested with GeoPandas, gpio, GPQ, GDAL, and DuckDB
 - Visit [GeoParquet.org](https://geoparquet.org), [Apache Arrow](https://arrow.apache.org/), and [OGC](https://github.com/opengeospatial/geoparquet) for more details on this cloud-optimized format.
 
