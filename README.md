@@ -31,7 +31,7 @@ The track features are derived from all broadcast points, and the `vessel_type_n
 - AIS Vessel Transit Counts 2023 [->](https://coast.noaa.gov/arcgis/rest/services/MarineCadastre/AISVesselTransitCounts2023/MapServer)
 - AIS Vessel Transit Counts 2024 [->](https://coast.noaa.gov/arcgis/rest/services/MarineCadastre/AISVesselTransitCounts2024/MapServer)
 - AIS Vessel Transit Counts 2025 [->](https://coast.noaa.gov/arcgis/rest/services/MarineCadastre/AISVesselTransitCounts2025/MapServer)
-- AIS Vessel Transit Counts 2026 [->](https://coast.noaa.gov/arcgis/rest/services/MarineCadastre/AISVesselTransitCounts2026/MapServer)
+
 
 These are REST-based tile cached map services, which are useful to visually explore the coverage and density of annual data from the harbor to a national scale.
 
